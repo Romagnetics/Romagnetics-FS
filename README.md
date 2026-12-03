@@ -1,11 +1,11 @@
-# FS-404, Midi Pedal and Software for the Roland SP-404 MK2
+# Romagnetics FS, Midi Pedal and Software for the SP-404 MK2 and RC pedals
 All the software used to make the Romagnetics FS-404 Midi Pedal.
 
 ![Banner](/04_Other/Readme_pictures/Banner.png)
 
 # 01_Pedal Schematics
 Here you can find the wiring to an Arduino Nano.
-Note: the FS-404 has been tested with the Arduino Uno as well as the Arduino Nano, but should be usable with any Arduino hardware.
+Note: the Romagnetics FS has been tested with the Arduino Uno as well as the Arduino Nano, but should be usable with any Arduino hardware.
 The pedal can send three different midi message.
 The message can be changed from the Computer Program.
 
@@ -29,7 +29,7 @@ Optional:
 Contains the Arduino sketch for the pedal.
 Please make sure to check all your connections before powering up.
 
-The notes played by the FS-404 can be changed using the companion software.
+The notes played by the Romgagnetics FS can be changed using the companion software.
 
 # 03_Computer Program
 Contains the Desktop program to upgrade the notes that are sent by the unit.
@@ -63,7 +63,7 @@ To update the pedal:
 
 1. Download the [ino file containing the Pedal's firmware at this link](/02_Arduino%20Program)
 2. Download the [Arduino IDE at the following link](https://www.arduino.cc/en/software/)
-3. Deconnect the 9V and MIDI ports and connect the Romagnetics FS-404 to your computer via USB.
+3. Deconnect the 9V and MIDI ports and connect the Romagnetics FS to your computer via USB.
    (Do not use a USBC to USBC cable. If needed, use two USB C to USB A cables connected together).
 4. If the board doesn't open in the Arduino IDE, please click on the boards manager and add the LGT8fx Boards addon.
 
